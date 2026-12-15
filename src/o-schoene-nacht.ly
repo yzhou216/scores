@@ -235,7 +235,7 @@ tenor = {
   r4 r r8 g8^\pMezzaVoce | % 46
   c'4( b) a | % 47
   g2 r8 g8 | % 48
-  << { e'4.( } { s4 s8^\< } >> g'8) c'8([ f'\!]) | % 49
+  << { e'4.( } { s8 s4^\< } >> g'8) c'8([ f'\!]) | % 49
   e'4.(^\> d'8) c'8([\! b]) | % 50
   a4^\p^.^\( r4 g4^.\) | % 51
   r4 c'4-.\( r4 | % 52
@@ -452,12 +452,18 @@ upper = {
   <fis'' fis'''>8 <e'' e'''>4 <dis'' dis'''>4 <cis'' cis'''>8~ | % 34
   <cis'' cis'''>8 <b' b''>4 <ais' ais''>4 <cis'' cis'''>8~ | % 35
   <cis'' cis'''>8 <b' b''>4 <a'! a''!>4 <fis' fis''>8) | % 36
-  r8_\cresc << { \voiceOne e''8( dis'' fis'' e'' gis') }
-  \new Voice { \voiceTwo b'4( gis'4 <e' gis'>8) } >> \oneVoice | % 37
-  r8 << { \voiceOne gis''8( fisis'' a'' gis'' b') }
-  \new Voice { \voiceTwo e''4 b'4 <gis' b'>8 } >> \oneVoice | % 38
-  r8 << { \voiceOne cis'''8( bis'' dis''' cis''' e'') }
-  \new Voice { \voiceTwo e''4 e''4 <cis'' e''>8 } >> \oneVoice | % 39
+  r8_\cresc <<
+    { \voiceOne e''8( dis'' fis'' e'' gis') }
+    \new Voice { \voiceTwo b'4( gis'4 <e' gis'>8) }
+  >> \oneVoice | % 37
+  r8 <<
+    { \voiceOne gis''8( fisis'' a'' gis'' b') }
+    \new Voice { \voiceTwo e''4 b'4 <gis' b'>8 }
+  >> \oneVoice | % 38
+  r8 <<
+    { \voiceOne cis'''8( bis'' dis''' cis''' e'') }
+    \new Voice { \voiceTwo e''4 e''4 <cis'' e''>8 }
+  >> \oneVoice | % 39
   r8 <b' dis''>8[( <dis'' fis''>8]) <fis' b'>8[( <dis'' fis''>8])
   <dis' fis'>8\! | % 40
   \afterGrace a''!4\f\startTrillSpan( { gis''16[\stopTrillSpan a''] } cis'''16 fis'' a'' cis'' dis''' fis'' a'' dis'') | % 41
@@ -579,7 +585,7 @@ lower = {
   \omit TupletNumber
   r4 \tuplet 3/2 { fis,!8( es a) } r4 | % 60
   \tuplet 3/2 { g,8( e! c') } r4 cis!16(^\f g ais e' | % 61
-  << { g'8) r8 r4 \once \stemDown e,4 } { s16 s16^\> s8 s4 s8. s16\! } >> | % 62
+  << { g'8) r8 r4 \once \stemDown e,4 } { s16 s16^\> s8 s4 s8 s16\! s16 } >> | % 62
   s2. | % 63
   r4 \clef treble a16( cis' fis' a') r4 \clef bass | % 64
   e,16( b, e gis b e' gis'8) r4 | % 65
