@@ -156,8 +156,7 @@ upper = {
     }
     \new Voice {
       \voiceTwo
-      % UNSURE: ces' not seen as a head, only its flat sign
-      r4 <aes c' ees'>4 r4 <aes ces' ees'>4 |             % 21
+      r4 <aes ees'>4 r4 <aes ees'>4 |                     % 21
       r4 <bes ees' g'>4 r4 <aes d'>4 |                    % 22
       r4 <g bes>2. |                                      % 23
       r4 <g bes>2                                         % 24
@@ -172,7 +171,6 @@ upper = {
       f'2. g'4 |                                          % 25
       aes'2. c''4 |                                       % 26
       bes'2. g'4 |                                        % 27
-      % UNSURE: g may belong to the first chord
       <bes ees'>2 <ees' g' bes' ees''>2\arpeggio |        % 28
       c''1 |                                              % 29
       aes'1 |                                             % 30
@@ -203,22 +201,17 @@ upper = {
       s1 |                                                % 28
       r4 <c' ees' aes'>4 r4 <c' ees' aes'>4 |             % 29
       r4 <c' ees'>4 r4 <c' ees'>4 |                       % 30
-      % UNSURE: the second chord could be <c' g'>
       r4 <bes ees'>4 r4 <bes g'>4 |                       % 31
-      % UNSURE: the first chord could be <bes d'>
-      r4 <aes d'>4 r4 <g bes des'>4 |                     % 32
+      r4 <bes d'>4 r4 <g bes des'>4 |                     % 32
       r4 <ees' aes' c''>4 r4 <ees' aes' c''>4 |           % 33
-      % UNSURE: both chords could be <f' aes'>
       r4 <ees' aes'>4 r4 <ees' aes'>4 |                   % 34
       r4 <bes ees'>4 r4 <bes ees'>4 |                     % 35
       r4 <c' g'>4 r4 <c' e' g'>4 |                        % 36
       r4 <c' f'>4 r4 <c' f'>4 |                           % 37
-      % UNSURE: both chords could be <bes ees'> or <bes d'>
-      r4 <aes d'>4 r4 <aes d'>4 |                         % 38
+      r4 <bes d'>4 r4 <bes d'>4 |                         % 38
       r4 <bes ees'>4 r4 <bes d' aes'>4 |                  % 39
       r4 <g bes ees' g'>4 r4 <g bes des'>4 |              % 40
       r4 <ees' aes' c''>4 r4 <ees' aes' c''>4 |           % 41
-      % UNSURE: both chords could be <f' aes'>
       r4 <ees' aes'>4 r4 <ees' aes'>4 |                   % 42
       r4 <bes ees'>4 r4 <bes ees'>4 |                     % 43
       r4 <c' g'>4 r4 <c' e' g'>4 |                        % 44
@@ -274,7 +267,6 @@ lower = {
   <g, g>2 <ees, ees>2 |                                   % 35
   <e, e>2 <c, c>2 |                                       % 36
   <f, f>4 r4 <f,, f,>4 r4 |                               % 37
-  % UNSURE: tenuto marks in bars 38 and 39
   <bes,, bes,>4 r4 <aes, aes>2-- |                        % 38
   <g, g>2-- <f, f>2-- |                                   % 39
   <ees, ees>2 <ees, ees>2 |                               % 40
